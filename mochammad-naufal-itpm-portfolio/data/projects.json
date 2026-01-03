@@ -1,0 +1,37 @@
+[
+  {
+    "title": "IT Project Management Fundamentals",
+    "description": "An introductory course covering the basics of IT project management, including methodologies, tools, and best practices.",
+    "image": "https://via.placeholder.com/800x480.png?text=IT+Project+Management+Fundamentals",
+    "caseStudyLink": "https://example.com/case-study-itpm-fundamentals",
+    "liveDemoLink": "https://example.com/live-demo-itpm-fundamentals"
+  },
+  {
+    "title": "Agile Methodologies in IT",
+    "description": "A project focused on implementing Agile methodologies in IT projects, emphasizing flexibility and customer collaboration.",
+    "image": "https://via.placeholder.com/800x480.png?text=Agile+Methodologies",
+    "caseStudyLink": "https://example.com/case-study-agile-methodologies",
+    "liveDemoLink": "https://example.com/live-demo-agile-methodologies"
+  },
+  {
+    "title": "Risk Management in IT Projects",
+    "description": "A comprehensive study on identifying, analyzing, and mitigating risks in IT project management.",
+    "image": "https://via.placeholder.com/800x480.png?text=Risk+Management",
+    "caseStudyLink": "https://example.com/case-study-risk-management",
+    "liveDemoLink": "https://example.com/live-demo-risk-management"
+  },
+  {
+    "title": "Project Scheduling Techniques",
+    "description": "An exploration of various project scheduling techniques and tools used in IT project management.",
+    "image": "https://via.placeholder.com/800x480.png?text=Project+Scheduling",
+    "caseStudyLink": "https://example.com/case-study-project-scheduling",
+    "liveDemoLink": "https://example.com/live-demo-project-scheduling"
+  },
+  {
+    "title": "Stakeholder Management",
+    "description": "A project focusing on strategies for effective stakeholder management in IT projects.",
+    "image": "https://via.placeholder.com/800x480.png?text=Stakeholder+Management",
+    "caseStudyLink": "https://example.com/case-study-stakeholder-management",
+    "liveDemoLink": "https://example.com/live-demo-stakeholder-management"
+  }
+]

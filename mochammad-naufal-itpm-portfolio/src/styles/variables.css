@@ -1,0 +1,10 @@
+:root {
+  --primary-color: #0d66b2; /* Main blue color */
+  --secondary-color: #9ad2ff; /* Light blue for accents */
+  --background-color: #ffffff; /* White background */
+  --text-color: #071129; /* Dark text color */
+  --muted-color: #cbd5e1; /* Muted text color */
+  --border-radius: 8px; /* Standard border radius */
+  --container-width: 1100px; /* Max width for containers */
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for elements */
+}
